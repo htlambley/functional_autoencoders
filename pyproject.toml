@@ -7,11 +7,11 @@ build-backend = "setuptools.build_meta"  # If not defined, then legacy behavior 
 
 [project]
 name = "functional_autoencoders"
-version = "2.0.0"  
+version = "2.0.1"  
 description = "Functional autoencoder (FAE) and functional variational autoencoder (FVAE)"
 readme = "README.md"
 requires-python = ">=3.12"
-license = {file = "LICENSE"}
+license = "MIT"
 keywords = ["machine learning", "deep learning", "autoencoders"]
 
 authors = [
@@ -53,3 +53,8 @@ ipywidgets = "^8.1.8"
 scikit-learn = "^1.9.0"
 tqdm = "^4.70.0"
 torch = "^2.13.0"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.4.0,<8.0.0)"
+]

@@ -17,10 +17,9 @@ The `functional_autoencoders` module contains implementations of
 
 ## Latest version
 
-The latest version of `functional_autoencoders`, accessible from the [Releases page](https://github.com/htlambley/functional_autoencoders/releases), is version [v2.0.0](https://github.com/htlambley/functional_autoencoders/releases/tag/v2.0.0). 
+The latest version of `functional_autoencoders`, accessible from the [Releases page](https://github.com/htlambley/functional_autoencoders/releases), is version [v2.0.1](https://github.com/htlambley/functional_autoencoders/releases/tag/v2.0.1). 
 
-Version v2.0.0 includes bug fixes and can be used to reproduce the experiments in the current arXiv and JMLR versions of the article "Autoencoders in Function Space".
-
+Version v2 includes bug fixes and can be used to reproduce the experiments in the current arXiv and JMLR versions of the article "Autoencoders in Function Space".
 
 
 ## Quickstart
