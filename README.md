@@ -26,7 +26,7 @@ Version v2 includes bug fixes and can be used to reproduce the experiments in th
 
 **If you want to install the `functional_autoencoders` package** (e.g., to use in your own projects and notebooks): clone the repository and install the package using `pip` with
 
-    pip install git+https://github.com/htlambley/functional_autoencoders.git@v2.0.0
+    pip install git+https://github.com/htlambley/functional_autoencoders.git@v2.0.1
 
 You can then import the `functional_autoencoders` package in your own scripts and notebooks.
 To get started, why not follow one of our quickstart notebooks:
